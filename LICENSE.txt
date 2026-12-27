@@ -1,0 +1,12 @@
+Kingdom Rush Vengeance Co-op - co-op mod for Kingdom Rush Vengeance
+Copyright (c) 2026 robertojun22
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0). To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+In short: you may share and adapt this mod, as long as you give credit, do not use it for commercial purposes, and
+distribute your changes under the same license.
+
+This license covers only the mod's own work. Kingdom Rush Vengeance and its art belong to Ironhide Game Studio; the
+mod's coloured panels and frames (CoopMod\art) are edited from the game's interface art and are not covered by it.
+MinHook and the llvm-mingw runtime keep their own licenses (see CoopMod\licenses in the zip).
