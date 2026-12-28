@@ -14,7 +14,7 @@ Play **Kingdom Rush Vengeance** with a friend: **2 players, online through Steam
 
 - **Online co-op over Steam:** press "Invite friend" on the map and play the same battle together.
 - **Local co-op:** press "Add local player" on the map, and player 2 joins with a controller or a second mouse.
-- **One hero each:** every player controls only their own hero and its special (P1 blue, P2 red).
+- **One hero each:** every player chooses and controls their own hero and its special. A blue border marks P1's hero and a red one P2's, on the map, in the hero room and in battle.
 - **Separate gold:** each player gets half of the level's gold and has their own panel, build menu and aim markers.
 - **Pay together:** both players can put gold into the same tower, upgrade or ability. When it is sold, each gets their part back.
 - **Difficulty for two:** more enemies, tougher bosses and a bit more gold. You can change it in the settings file.
@@ -39,7 +39,7 @@ Play **Kingdom Rush Vengeance** with a friend: **2 players, online through Steam
 
 **Online:** open the map and press **Invite friend** (or **F7**), then choose a friend in the Steam window. The host chooses the levels. Each player uses a hero from their own hero room.
 
-**Same PC:** on the map, before the level starts, press **Add local player**. Then player 2 presses **A** on a controller or clicks a second mouse. The same button removes player 2, and **F8** does the same. With only one mouse, **F9** changes which player it controls.
+**Same PC:** on the map, before the level starts, press **Add local player**. Then player 2 presses **A** on a controller or clicks a second mouse. The same button removes player 2, and **F8** does the same. Each player chooses a hero and spends its points in the hero room, with their own cursor. With only one mouse, **F9** changes which player it controls.
 
 The mod skips the game's launcher. Hold **Shift** while the game starts to see it.
 
@@ -77,7 +77,7 @@ Jogue **Kingdom Rush Vengeance** com um amigo: **2 jogadores, online pela Steam 
 
 - **Co-op online pela Steam:** aperte o botão de convidar amigo no mapa e joguem a mesma batalha.
 - **Co-op local:** aperte "Jogador local" no mapa, e o jogador 2 entra com um controle ou um segundo mouse.
-- **Um herói para cada:** cada jogador controla só o próprio herói e o especial dele (P1 azul, P2 vermelho).
+- **Um herói para cada:** cada jogador escolhe e controla o próprio herói e o especial dele. A borda azul marca o herói do P1 e a vermelha o do P2, no mapa, na sala dos heróis e na batalha.
 - **Ouro separado:** cada um recebe metade do ouro da fase e tem o próprio painel, menu de construção e marcadores de mira.
 - **Pagar juntos:** os dois podem colocar ouro na mesma torre, melhoria ou habilidade. Na venda, cada um recebe a sua parte.
 - **Dificuldade para dois:** mais inimigos, chefes mais fortes e um pouco mais de ouro. Dá para mudar no arquivo de configurações.
@@ -102,7 +102,7 @@ Jogue **Kingdom Rush Vengeance** com um amigo: **2 jogadores, online pela Steam 
 
 **Online:** abra o mapa e aperte o botão de convidar amigo (ou **F7**) e escolha o amigo na janela da Steam. O anfitrião escolhe as fases. Cada jogador usa um herói da própria sala de heróis.
 
-**No mesmo PC:** no mapa, antes de a fase começar, aperte **Jogador local**. Depois o jogador 2 aperta **A** no controle ou clica com um segundo mouse. O mesmo botão remove o jogador 2, e **F8** faz o mesmo. Com um mouse só, **F9** troca o jogador que ele controla.
+**No mesmo PC:** no mapa, antes de a fase começar, aperte **Jogador local**. Depois o jogador 2 aperta **A** no controle ou clica com um segundo mouse. O mesmo botão remove o jogador 2, e **F8** faz o mesmo. Cada jogador escolhe um herói e gasta os pontos dele na sala dos heróis, com o próprio cursor. Com um mouse só, **F9** troca o jogador que ele controla.
 
 ### Como remover
 
