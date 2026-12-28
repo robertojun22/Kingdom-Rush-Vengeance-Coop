@@ -1,12 +1,16 @@
-Kingdom Rush Vengeance Co-op - co-op mod for Kingdom Rush Vengeance
-Copyright (c) 2026 robertojun22
+Double Vengeance - co-op mod for Kingdom Rush Vengeance
+Copyright (c) 2026 robertojun22. All rights reserved, except for the permissions below.
 
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License
-(CC BY-NC-SA 4.0). To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
+YOU MAY
+- use this mod for free;
+- share copies of it, and share your own changes to it, for free, as long as you credit robertojun22 and keep this file.
 
-In short: you may share and adapt this mod, as long as you give credit, do not use it for commercial purposes, and
-distribute your changes under the same license.
+YOU MAY NOT
+- upload this mod to Nexus Mods. I do not authorize anyone to upload this mod to Nexus Mods. This covers the original files, modified versions and any part of the mod.
+- sell it, or put it behind a payment, a subscription or an ad link.
 
-This license covers only the mod's own work. Kingdom Rush Vengeance and its art belong to Ironhide Game Studio; the
-mod's coloured panels and frames (CoopMod\art) are edited from the game's interface art and are not covered by it.
-MinHook and the llvm-mingw runtime keep their own licenses (see CoopMod\licenses in the zip).
+These terms cover only the mod's own work. Kingdom Rush Vengeance and its art belong to Ironhide Game Studio; the
+mod's coloured panels and frames (CoopMod\art) are edited from the game's interface art and are not covered.
+MinHook and the llvm-mingw runtime keep their own licenses (see CoopMod\licenses).
+
+The mod is provided as it is, without any warranty.
